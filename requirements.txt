@@ -1,0 +1,8 @@
+anthropic>=0.25
+chromadb>=0.5
+langchain-community>=0.2
+langchain-anthropic>=0.1
+pypdf>=4.0
+python-dotenv>=1.0
+python-docx>=1.1
+sentence-transformers>=3.0
